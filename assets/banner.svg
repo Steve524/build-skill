@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
+  <title id="title">build-skill — Prove a skill helps before you keep it.</title>
+  <desc id="desc">A blueprint-style diagram: one prompt runs with the skill and without it, a blind judge compares A and B, then you keep it or drop it.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#0B3D86"/>
+      <stop offset="1" stop-color="#102F61"/>
+    </linearGradient>
+    <pattern id="fine" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#B8E5FF" stroke-opacity=".065"/>
+    </pattern>
+    <pattern id="major" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0H0V80" fill="none" stroke="#B8E5FF" stroke-opacity=".12"/>
+    </pattern>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="m1 1 4 2-4 2" fill="none" stroke="#B8E8FF" stroke-width="1.4"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: Consolas, "Liberation Mono", monospace; }
+      .label { font-size: 11px; letter-spacing: 1.6px; fill: #B8E8FF; }
+      .wire { fill: none; stroke: #B8E8FF; stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; }
+    </style>
+  </defs>
+  <path fill="url(#paper)" d="M0 0h1280v320H0z"/>
+  <path fill="url(#fine)" d="M0 0h1280v320H0z"/>
+  <path fill="url(#major)" d="M0 0h1280v320H0z"/>
+  <rect x="24.5" y="24.5" width="1231" height="271" fill="none" stroke="#B8E8FF" stroke-opacity=".22"/>
+  <path d="M24 44V24h20 M1236 24h20v20 M24 276v20h20 M1236 296h20v-20" class="wire"/>
+  <path d="M636.5 64v192" stroke="#B8E8FF" stroke-opacity=".22" stroke-dasharray="3 7"/>
+
+  <text x="66" y="84" class="mono label">AN AGENT SKILL / PROOF, NOT VIBES</text>
+  <text x="62" y="172" fill="#F5FBFF" font-size="88" font-weight="650" letter-spacing="-3.6">build-skill</text>
+  <text x="66" y="216" fill="#E1F4FF" font-size="22">Prove a skill helps before you keep it.</text>
+  <path d="M66 247h38" class="wire"/>
+  <text x="116" y="251" class="mono" font-size="11" letter-spacing="1.2" fill="#B8E8FF">DRAFT → TEST → JUDGE → FIX</text>
+
+  <g fill="none" stroke="#B8E8FF" stroke-opacity=".5" stroke-width="1">
+    <path d="M688 49h498 M688 44v10 M1186 44v10 M685 52l6-6 M1183 52l6-6"/>
+  </g>
+  <text x="688" y="81" class="mono label">01 / RUN TWICE</text>
+  <text x="864" y="81" class="mono label">02 / JUDGE</text>
+  <text x="1040" y="81" class="mono label">03 / DECIDE</text>
+
+  <g class="wire">
+    <rect x="688" y="100" width="146" height="64" fill="#103C79"/>
+    <rect x="688" y="180" width="146" height="64" fill="#103C79" stroke-dasharray="5 5"/>
+    <rect x="864" y="100" width="146" height="144" fill="#103C79"/>
+    <rect x="1040" y="100" width="146" height="144" fill="#103C79"/>
+    <path d="M834 132h24 M834 212h24 M1010 171h24" marker-end="url(#arrow)"/>
+    <path d="M880 145h114 M1056 145h114" stroke-opacity=".4"/>
+  </g>
+  <g fill="#B8E8FF" class="mono" font-size="11" letter-spacing="1.2">
+    <text x="880" y="128">BLIND</text>
+    <text x="1056" y="128">VERDICT</text>
+  </g>
+  <g fill="#F5FBFF" font-size="19" font-weight="600">
+    <text x="704" y="138">with skill</text>
+    <text x="704" y="218">without</text>
+    <text x="880" y="180">A or B?</text>
+    <text x="1081" y="180">keep it</text>
+    <text x="1081" y="215">drop it</text>
+  </g>
+  <text x="880" y="220" fill="#B8E8FF" font-size="12">labels hidden</text>
+  <path d="m1056 175 6 6 11-12 M1057 204l11 11 M1068 204l-11 11" class="wire" stroke-width="2.5"/>
+  <text x="937" y="267" class="mono" font-size="10" letter-spacing="1.1" fill="#B8E8FF" text-anchor="middle">SAME PROMPT. FRESH AGENTS.</text>
+  <path d="M1008 278.5h247" stroke="#B8E8FF" stroke-opacity=".3"/>
+  <text x="1023" y="290" class="mono" font-size="9" letter-spacing="1" fill="#B8E8FF">IN DEVELOPMENT</text>
+  <text x="1238" y="290" class="mono" font-size="9" letter-spacing="1" fill="#B8E8FF" text-anchor="end">SK—001</text>
+</svg>
